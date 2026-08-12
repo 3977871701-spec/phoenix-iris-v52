@@ -1,0 +1,6 @@
+# *.ps1: UTF-8 BOM required for Windows PowerShell 5.x; CRLF for Windows zips.
+scripts/*.ps1 text eol=crlf
+packaging/Iris_Install_Windows.bat text eol=crlf
+packaging/Iris_Install_Windows_WSL.bat text eol=crlf
+install_windows.bat text eol=crlf
+scripts/install_one_click.bat text eol=crlf

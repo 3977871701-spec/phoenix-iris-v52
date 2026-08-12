@@ -1,0 +1,10 @@
+# Iris 定稿皮肤（无日期、无构建号）— 由 install_one_click 末尾强制同步到 $HERMES_HOME/skins/phoenix.yaml
+# 与 bundled/phoenix_v513/_package_skins/phoenix.yaml 内容对齐；勿在 branding 里加日期。
+name: phoenix
+description: "不死鸟 Phoenix🔥Iris — 浴火不灭，迭代永生"
+
+branding:
+  agent_name: "Hermes × Phoenix🔥Iris"
+  welcome: "🔥 Hermes × Phoenix🔥Iris — 浴火不灭，迭代永生"
+  goodbye: "🔥 不死鸟浴火，下次重生再见！"
+  response_label: " Phoenix🔥Iris "

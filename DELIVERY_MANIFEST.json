@@ -1,0 +1,49 @@
+{
+  "delivery_id": "phoenix-iris-unified-r1",
+  "delivery_name_zh": "不死鸟 Phoenix · Iris（伊里斯）统一交付包",
+  "delivery_revision": "r1",
+  "codename_en": "Iris",
+  "codename_zh": "伊里斯",
+  "codename_blurb_zh": "彩虹女神、众神信使之一，与 Hermes 传讯意象相合。",
+  "description_zh": "单 zip 编排安装：bundled 内 V5.1.3 大脑 + phoenix_v52（V5.2 MCP）；Hermes 由学员单独安装官方包。Windows 脚本 UTF-8-BOM + chcp 65001；解压根目录安装入口为纯英文 Iris_Install_*，并附 Iris_README.txt 防资源管理器解压中文文件名乱码。",
+  "components": {
+    "hermes": {
+      "note_zh": "不包含在本 zip；学员使用你们提供的 Hermes 官方安装包，已装可跳过。"
+    },
+    "phoenix_brain": {
+      "expected_path": "bundled/phoenix_v513",
+      "version_label_zh": "V5.1.3（以你们放入的释放包为准）；install.ps1 须 UTF-8-BOM"
+    },
+    "phoenix_mcp": {
+      "path": "phoenix_v52",
+      "version": "5.2.1",
+      "pypi_name": "phoenix-v52"
+    }
+  },
+  "primary_entrypoints": {
+    "full_stack_mac_linux": "phoenix_v52/scripts/install_full_stack.sh",
+    "full_stack_windows": "phoenix_v52/scripts/install_full_stack.ps1",
+    "mcp_only_mac_linux": "phoenix_v52/scripts/install_one_click.sh",
+    "mcp_only_windows": "phoenix_v52/install_windows.bat"
+  },
+  "wizard_scripts": {
+    "keys_routing": "phoenix_v52/scripts/setup_keys_optional.py",
+    "post_install_health": "phoenix_v52/scripts/post_install_status.py"
+  },
+  "zip_root_readme_copy": "不死鸟_Phoenix_Iris_r1_请先读.txt",
+  "zip_root_iris_readme_ascii": "Iris_README.txt",
+  "zip_root_python_install_guide": "Iris_Install_Python_first.txt",
+  "zip_root_one_click_windows": "Iris_Install_Windows.bat",
+  "zip_root_one_click_windows_wsl": "Iris_Install_Windows_WSL.bat",
+  "zip_root_one_click_macos": "Iris_Install_macOS.command",
+  "zip_root_one_click_linux": "Iris_Install_Linux.sh",
+  "zip_root_start_here_copy": "【START】新人只看这一页.md",
+  "full_install_doc": "phoenix_v52/docs/DELIVERY_Iris_伊里斯_统一交付包_完整安装说明.md",
+  "newcomer_one_page": "phoenix_v52/docs/START_HERE_新人只看这一页.md",
+  "release_preflight": {
+    "prepare_brain_sh": "phoenix_v52/scripts/prepare_iris_bundled_brain.sh",
+    "prepare_brain_ps1": "phoenix_v52/scripts/prepare_iris_bundled_brain.ps1",
+    "verify_bundled_brain": "phoenix_v52/scripts/verify_iris_release_bundle.sh",
+    "dev_allow_no_brain_env_zh": "仅开发机：PHOENIX_IRIS_ALLOW_NO_BRAIN=1 后再跑 install_full_stack"
+  }
+}

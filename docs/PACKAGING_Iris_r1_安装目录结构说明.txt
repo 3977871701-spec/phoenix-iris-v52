@@ -1,0 +1,18 @@
+不死鸟 Phoenix · Iris（伊里斯）— 解压根目录应长什么样（r1）
+
+与 phoenix_v52 同级（解压根）建议包含：
+
+  不死鸟_Phoenix_Iris_r1_请先读.txt
+  Iris_README.txt                    ← 纯英文文件名；Windows 解压乱码时先看
+  Iris_Install_Python_first.txt      ← Python 低于 3.10 时先看（链接 + PATH）
+  【START】新人只看这一页.md
+  Iris_Install_Windows.bat          ← Windows 本机 + Hermes 在 Windows
+  Iris_Install_Windows_WSL.bat                ← 老师要求 WSL 或 Hermes 只在 WSL/Linux（没装 WSL 勿点）
+  Iris_Install_macOS.command      ← 苹果 Mac
+  Iris_Install_Linux.sh             ← Linux 各发行版
+  Iris_TROUBLESHOOTING_API_429_zh.txt  ← 可选：429/限流新人提示（纯文本）
+  hermes_skin_branding_SPEC.txt        ← 可选：Hermes 皮肤两行定稿（顶栏 / 会话，无日期）
+  bundled/phoenix_v513/
+  phoenix_v52/
+
+以上 4 个「一键」脚本 + Iris_README.txt + Iris_Install_Python_first.txt 均来自：phoenix_v52/packaging/

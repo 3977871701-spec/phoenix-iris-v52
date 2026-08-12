@@ -1,0 +1,17 @@
+不死鸟 Phoenix · Iris（伊里斯）— API 429 / 轮转 / 报空 新人提示（可放 zip 根）
+
+【是什么】HTTP 429、Rate limit、usage limit：是「模型渠道」限流或套餐用完，不是电脑坏了。日志里若写 Rate limited. Waiting…：是在等重试，先别狂点。
+
+【客户必做下一步 — 按顺序】
+① 看报错里 resets_in_seconds，等够再试，不要连发。
+② 打开 Hermes，看默认模型是不是已限额的渠道；能换就换成「还有额度」的一家，并核对 Key 与渠道一致。
+③ 五档用户：先不要再发 /深度 /大神 /真神，回到日常一句「你好」；再查 V5.1.3 INSTALL 里每档 Key、Base URL、模型 id 是否成套。
+④ 改完 Key 或模型后：重启 Hermes / gateway。
+⑤ 仍轮空：跑大脑自带 doctor；把报错截图 + 你已做步骤发给老师。
+
+【自愈说明】能「自动切回默认模型、自动换 fallback」要在 Phoenix 大脑里写 429 分支；本 zip 提供的是上面这段「引导」；若你们大脑已升级支持自动降级，界面会少慌一些。
+
+【皮肤两行无日期】顶栏 Hermes × Phoenix🔥Iris · 会话 Phoenix🔥Iris — 详见 ~/.hermes/hermes_skin_branding_SPEC.txt
+
+更完整说明：phoenix_v52/docs/TROUBLESHOOTING_429_轮空与恢复路径.md
+白话「第二棒脚本」：phoenix_v52/docs/白话_Hermes皮肤YAML与apply脚本第二棒.md

@@ -1,0 +1,32 @@
+﻿不死鸟 Iris / Phoenix V5.2 — 请先装好 Python 3.10+（再跑一键安装）
+
+本包要求：Python >= 3.10（与 phoenix-v52、MCP 依赖一致）。若安装时报
+  requires a different Python: 3.9.x not in '>=3.10'
+说明当前默认 Python 太旧，按下面做即可，不要硬装。
+
+──────────────── Windows（最常见）────────────────
+1）打开官方下载页（任选其一复制到浏览器）：
+   https://www.python.org/downloads/windows/
+   或总入口：https://www.python.org/downloads/
+2）安装 3.10 / 3.11 / 3.12 均可；安装向导第一页务必勾选：
+   「Add python.exe to PATH」/「将 python 添加到 PATH」。
+3）关掉当前黑色安装窗口，重新双击 Iris_Install_Windows.bat（或重新打开终端）。
+4）在 cmd 里自检：py -3 --version   （应显示 3.10 及以上）
+
+若已装多个版本但 py -3 仍指向 3.9：打开「应用和功能」卸载旧 Python，或安装后用「管理应用执行别名」关闭 Windows Store 的 python 占位。
+
+──────────────── macOS ────────────────
+推荐：brew install python@3.12
+或从 https://www.python.org/downloads/macos/ 下载安装包。
+终端：python3 --version 应为 3.10+。
+
+──────────────── Linux / WSL（Ubuntu 例）────────────────
+sudo apt update
+sudo apt install -y python3.12 python3.12-venv
+python3.12 --version
+若默认 python3 仍是 3.9，可在安装脚本前指定：export PYTHON=python3.12
+
+WSL 与 Windows 各有一套 Python；Hermes 在 WSL 里跑，就在 WSL 里把 python3 升到 3.10+ 再装。
+
+──────────────── 仍卡住时 ────────────────
+把「py -3 --version」或「python3 --version」整行截图发给老师。

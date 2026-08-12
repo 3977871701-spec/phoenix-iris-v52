@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phoenix-v52"
+version = "5.2.1"
+description = "不死鸟 Phoenix V5.2 AutoExec — automation layer for Hermes Agent (MCP satellite)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Phoenix / 不死鸟" }]
+keywords = ["hermes", "mcp", "automation", "phoenix"]
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0", "pyyaml>=6.0"]
+full = [
+    "beautifulsoup4>=4.12.0",
+    "bottle>=0.12.0",
+    "requests>=2.28.0",
+    "simple-websocket-server>=0.4.0",
+]
+desktop = ["mss>=9.0.0"]
+dev = ["pytest>=7.0"]
+all = ["mcp>=1.2.0", "beautifulsoup4>=4.12.0", "bottle>=0.12.0", "requests>=2.28.0", "simple-websocket-server>=0.4.0", "mss>=9.0.0"]
+
+[project.scripts]
+phoenix-v52-mcp = "phoenix_v52.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["phoenix_v52*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,0 +1,39 @@
+# Hermes 皮肤 — Phoenix / Iris 品牌文案定稿（无日期）
+
+> 下列字符串供填入 **Hermes Agent** 皮肤配置（YAML/JSON 字段名以你手上的 Hermes 版本为准）。  
+> **禁止**在顶栏与会话品牌两处写 **构建日期、zip 编号、commit**。
+
+---
+
+## A. 开机 / 顶栏 / 品牌条（界面最上方、Hermes 与不死鸟融合那一行）
+
+**定稿文案（整行）：**
+
+```text
+Hermes × Phoenix🔥Iris
+```
+
+- `×` 可用半角 **`x`** 代替：`Hermes x Phoenix🔥Iris`（若字体缺乘号）。  
+- `🔥` 若终端/字体显示为方块，可改为竖线 `|`：`Hermes × Phoenix | Iris`（需与运营统一一种）。
+
+---
+
+## B. 会话区 / 输入框附近（聊天主区域品牌，短）
+
+**定稿文案：**
+
+```text
+Phoenix🔥Iris
+```
+
+- 同上，**不写版本号、不写日期**；版本号只出现在「关于」长页或内部 `phoenix_install_profile.json`，**不要**挤进这两行皮肤主文案。
+
+---
+
+## C. 交给皮肤维护同事时附一句
+
+把 A、B 分别映射到 Hermes 皮肤里对应 **window title / header / subtitle / composer hint** 等字段即可；映射完在 **macOS + Windows** 各解压验收一次。
+
+---
+
+*与 `docs/IRIS_BRANDING_展示名与皮肤约定.md` 同步；Iris r1。*

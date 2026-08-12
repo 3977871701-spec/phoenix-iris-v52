@@ -1,0 +1,22 @@
+# Windows 侧优先维护 / 验收的文件（路径相对 phoenix_v52 项目根）
+
+scripts/install_full_stack.ps1
+scripts/install.ps1
+scripts/windows_utf8_console.ps1
+scripts/install_one_click.bat
+scripts/prepare_iris_bundled_brain.ps1
+packaging/Iris_Install_Windows.bat
+packaging/Iris_Install_Windows_WSL.bat
+install_windows.bat
+.gitattributes
+
+# 关联阅读（一般不改换行，除非懂行）
+docs/DELIVERY_Iris_伊里斯_统一交付包_完整安装说明.md   # 第六节
+packaging/Iris_README.txt
+
+# 打 zip 前校验（bash）
+scripts/verify_iris_release_bundle.sh
+
+# 大脑目录（运行时生成，不进干净 git）
+bundled/phoenix_v513/install.ps1
+bundled/phoenix_v513/install.bat

@@ -1,0 +1,40 @@
+╔══════════════════════════════════════════════════════════╗
+║   不死鸟 Phoenix · Iris（伊里斯）统一交付包 r1           ║
+╚══════════════════════════════════════════════════════════╝
+
+【Windows：解压后中文文件名乱码？】
+  先看  Iris_README.txt  （全英文文件名，记事本可正常读中文说明）
+  再按说明双击  Iris_Install_Windows.bat  或  Iris_Install_Windows_WSL.bat
+
+【Python 低于 3.10 / pip 报 requires a different Python】
+  先看  Iris_Install_Python_first.txt  （记事本打开；含 python.org 链接与 PATH 说明）
+  装完 Python 关掉窗口再重新双击安装；安装脚本也会在版本不够时尝试打开下载页。
+
+【晕？只看一页】
+  phoenix_v52\docs\START_HERE_新人只看这一页.md
+  （zip 根目录请放副本：【START】新人只看这一页.md）
+
+【一键安装 — 看文件名：你是哪种电脑，就只点对应那一个（勿四个全点）】
+  文件在 phoenix_v52\packaging\，打 zip 时请复制到 zip 最外层（与 phoenix_v52 同级）。
+
+  【用 Windows、Hermes 也在 Windows 里】
+    → Iris_Install_Windows.bat（双击即可）
+
+  【老师要求用 WSL，或 Hermes 只在 WSL/Linux 里】（没装 WSL 不要点这条）
+    → Iris_Install_Windows_WSL.bat（双击后会在 WSL2 里装）
+
+  【用苹果 Mac】
+    → Iris_Install_macOS.command（chmod +x 后双击，或终端 bash 该文件）
+
+  【用 Linux】
+    → Iris_Install_Linux.sh（chmod +x 后 ./Iris_Install_Linux.sh）
+
+【Hermes 说 bundled 是空的？】
+  ① 完整 Iris 必须含 5.1.3：空说明**发包漏拷大脑**，让老师按 phoenix_v52/bundled/README.txt 里「prepare + verify」重打 zip。
+  ② 路径要给「桌面包根」：同一层里必须既有 bundled 又有 phoenix_v52，勿只指 phoenix_v52 里面。
+
+【Hermes】
+  先用官方安装包装好。zip 不能「丢进 Hermes 自动装进系统」，详见 START 一页。
+
+【完整长文（老师备查）】
+  phoenix_v52\docs\DELIVERY_Iris_伊里斯_统一交付包_完整安装说明.md
